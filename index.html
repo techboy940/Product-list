@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sweet Treats — Desserts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-wrap">
+
+    <main class="content">
+      <header class="page-header">
+        <h1>Desserts</h1>
+      </header>
+
+      <section class="products">
+        <div class="product-grid">
+          
+          <article class="product" data-name="Waffle with Berries" data-price="6.50">
+            <div class="media">
+              <img src="./images/image-waffle-desktop.jpg" alt="Waffle with Berries">
+            </div>
+            <div class="meta">
+              <p class="category">Waffle</p>
+              <h3 class="title">Waffle with Berries</h3>
+              <p class="price">$6.50</p>
+              <div class="card-controls">
+                <button class="add-btn" aria-label="Add Waffle to cart">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Vanilla Bean Crème Brûlée" data-price="7.00">
+            <div class="media">
+              <img src="/images/image-creme-brulee-desktop.jpg" alt="Crème Brûlée">
+            </div>
+            <div class="meta">
+              <p class="category">Crème Brûlée</p>
+              <h3 class="title">Vanilla Bean Crème Brûlée</h3>
+              <p class="price">$7.00</p>
+              <div class="card-controls">
+                <button class="add-btn">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Macaron Mix of Five" data-price="8.00">
+            <div class="media">
+              <img src="./images/image-macaron-desktop.jpg" alt="Macarons">
+            </div>
+            <div class="meta">
+              <p class="category">Macaron</p>
+              <h3 class="title">Macaron Mix of Five</h3>
+              <p class="price">$8.00</p>
+              <div class="card-controls">
+                <button class="add-btn">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Classic Tiramisu" data-price="5.50">
+            <div class="media">
+              <img src="./images/image-tiramisu-desktop.jpg" alt="Tiramisu">
+            </div>
+            <div class="meta">
+              <p class="category">Tiramisu</p>
+              <h3 class="title">Classic Tiramisu</h3>
+              <p class="price">$5.50</p>
+              <div class="card-controls">
+                <button class="add-btn">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Pistachio Baklava" data-price="4.00">
+            <div class="media">
+              <img src="./images/image-baklava-desktop.jpg" alt="Baklava">
+            </div>
+            <div class="meta">
+              <p class="category">Baklava</p>
+              <h3 class="title">Pistachio Baklava</h3>
+              <p class="price">$4.00</p>
+              <div class="card-controls">
+                <button class="add-btn">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Lemon Meringue Pie" data-price="5.00">
+            <div class="media">
+              <img src="./images/image-meringue-desktop.jpg" alt="Lemon Pie">
+            </div>
+            <div class="meta">
+              <p class="category">Pie</p>
+              <h3 class="title">Lemon Meringue Pie</h3>
+              <p class="price">$5.00</p>
+              <div class="card-controls">
+                <button class="add-btn">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Red Velvet Cake" data-price="4.50">
+            <div class="media">
+              <img src="./images/image-cake-desktop.jpg" alt="Red Velvet">
+            </div>
+            <div class="meta">
+              <p class="category">Cake</p>
+              <h3 class="title">Red Velvet Cake</h3>
+              <p class="price">$4.50</p>
+              <div class="card-controls">
+                <button class="add-btn">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-name="Salted Caramel Brownie" data-price="5.50">
+            <div class="media">
+              <img src="./images/image-brownie-desktop.jpg" alt="Brownie">
+            </div>
+            <div class="meta">
+              <p class="category">Brownie</p>
+              <h3 class="title">Salted Caramel Brownie</h3>
+              <p class="price">$5.50</p>
+              <div class="card-controls">
+                <button class="add-btn">Add to Cart</button>
+                <div class="qty-badge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart">
+      <div class="cart-inner">
+        <h2>Your Cart (<span id="cart-count">0</span>)</h2>
+
+        <ul id="cart-items" class="cart-items" aria-live="polite"></ul>
+
+        <div class="cart-summary">
+          <div class="line">
+            <span>Subtotal</span>
+            <strong id="cart-subtotal">$0.00</strong>
+          </div>
+          <div class="line small">
+            <span>Discount</span>
+            <span id="cart-discount">—</span>
+          </div>
+          <div class="line total">
+            <span>Order Total</span>
+            <strong id="cart-total">$0.00</strong>
+          </div>
+          <p class="note">This is a carbon-neutral delivery</p>
+          <button id="confirm-order" class="confirm-btn" disabled>Confirm Order</button>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
